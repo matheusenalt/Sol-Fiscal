@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "Códigos e descrições fictícios",
+    "recordCount": 4
+  },
+  "items": [
+    {
+      "codigo": "99000001",
+      "descricao": "Caneca de demonstração"
+    },
+    {
+      "codigo": "99000002",
+      "descricao": "Caixa de papel de demonstração"
+    },
+    {
+      "codigo": "99000003",
+      "descricao": "Suporte de madeira de demonstração"
+    },
+    {
+      "codigo": "99000004",
+      "descricao": "Marcador de demonstração"
+    }
+  ]
+}

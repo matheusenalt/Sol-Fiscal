@@ -1,0 +1,47 @@
+{
+  "id": "sol-fiscal-demo-v1",
+  "source": "Cenários fictícios criados para esta demonstração",
+  "date": "sem vigência fiscal",
+  "official": [
+    "99000001",
+    "99000002",
+    "99000003",
+    "99000004"
+  ],
+  "special": {
+    "99000001": {
+      "s": "AMARELO",
+      "n": 1,
+      "cst": "991",
+      "cc": "991001",
+      "base": "Regra fictícia para exercitar classificação única."
+    },
+    "99000002": {
+      "s": "VERMELHO",
+      "n": 2
+    },
+    "99000003": {
+      "s": "AMARELO",
+      "n": 1,
+      "cst": "992",
+      "cc": "992001",
+      "base": "Regra fictícia de cenário alternativo."
+    }
+  },
+  "options": {
+    "99000002": [
+      {
+        "cst": "991",
+        "cc": "991001",
+        "base": "Hipótese fictícia A.",
+        "r": "Caixa de papel simples"
+      },
+      {
+        "cst": "992",
+        "cc": "992001",
+        "base": "Hipótese fictícia B.",
+        "r": "Caixa de papel reforçada"
+      }
+    ]
+  }
+}

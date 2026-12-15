@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "nome": "Classes de demonstração",
+    "versaoReferencia": "Exemplo fictício"
+  },
+  "items": [
+    {
+      "cst": "991",
+      "cClassTrib": "991001",
+      "descricao": "Classe fictícia A"
+    },
+    {
+      "cst": "992",
+      "cClassTrib": "992001",
+      "descricao": "Classe fictícia B"
+    }
+  ]
+}
